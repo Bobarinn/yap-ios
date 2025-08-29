@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		860D66612E59C03400AE5E46 /* LiveKit in Frameworks */ = {isa = PBXBuildFile; productRef = 860D66602E59C03400AE5E46 /* LiveKit */; };
+		860D66632E59C07500AE5E46 /* LiveKit in Frameworks */ = {isa = PBXBuildFile; productRef = 860D66622E59C07500AE5E46 /* LiveKit */; };
+		860D66652E59C07B00AE5E46 /* LiveKit in Frameworks */ = {isa = PBXBuildFile; productRef = 860D66642E59C07B00AE5E46 /* LiveKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		860D663E2E59B52E00AE5E46 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +58,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				860D66612E59C03400AE5E46 /* LiveKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +66,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				860D66632E59C07500AE5E46 /* LiveKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,6 +74,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				860D66652E59C07B00AE5E46 /* LiveKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +87,7 @@
 				860D66312E59B52C00AE5E46 /* Xophie */,
 				860D66402E59B52E00AE5E46 /* XophieTests */,
 				860D664A2E59B52E00AE5E46 /* XophieUITests */,
+				860D665F2E59C03400AE5E46 /* Frameworks */,
 				860D66302E59B52C00AE5E46 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +100,13 @@
 				860D66472E59B52E00AE5E46 /* XophieUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		860D665F2E59C03400AE5E46 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +129,7 @@
 			);
 			name = Xophie;
 			packageProductDependencies = (
+				860D66602E59C03400AE5E46 /* LiveKit */,
 			);
 			productName = Xophie;
 			productReference = 860D662F2E59B52C00AE5E46 /* Xophie.app */;
@@ -135,6 +153,7 @@
 			);
 			name = XophieTests;
 			packageProductDependencies = (
+				860D66622E59C07500AE5E46 /* LiveKit */,
 			);
 			productName = XophieTests;
 			productReference = 860D663D2E59B52E00AE5E46 /* XophieTests.xctest */;
@@ -158,6 +177,7 @@
 			);
 			name = XophieUITests;
 			packageProductDependencies = (
+				860D66642E59C07B00AE5E46 /* LiveKit */,
 			);
 			productName = XophieUITests;
 			productReference = 860D66472E59B52E00AE5E46 /* XophieUITests.xctest */;
@@ -195,6 +215,9 @@
 			);
 			mainGroup = 860D66262E59B52C00AE5E46;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				860D665E2E59BE9500AE5E46 /* XCRemoteSwiftPackageReference "client-sdk-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 860D66302E59B52C00AE5E46 /* Products */;
 			projectDirPath = "";
@@ -393,6 +416,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs the mic for practice sessions.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -430,6 +454,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app needs the mic for practice sessions.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -583,6 +608,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		860D665E2E59BE9500AE5E46 /* XCRemoteSwiftPackageReference "client-sdk-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/livekit/client-sdk-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		860D66602E59C03400AE5E46 /* LiveKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 860D665E2E59BE9500AE5E46 /* XCRemoteSwiftPackageReference "client-sdk-swift" */;
+			productName = LiveKit;
+		};
+		860D66622E59C07500AE5E46 /* LiveKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 860D665E2E59BE9500AE5E46 /* XCRemoteSwiftPackageReference "client-sdk-swift" */;
+			productName = LiveKit;
+		};
+		860D66642E59C07B00AE5E46 /* LiveKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 860D665E2E59BE9500AE5E46 /* XCRemoteSwiftPackageReference "client-sdk-swift" */;
+			productName = LiveKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 860D66272E59B52C00AE5E46 /* Project object */;
 }
